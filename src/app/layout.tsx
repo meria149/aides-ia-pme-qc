@@ -30,7 +30,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               <span aria-hidden className="grid h-8 w-8 place-items-center rounded-lg bg-blue-700 text-sm text-white">IA</span>
               <span className="leading-tight">Aides IA <span className="text-slate-900">PME Québec</span></span>
             </Link>
-            <nav className="flex items-center gap-4 text-sm font-medium text-slate-700">
+            <nav className="flex items-center gap-4 whitespace-nowrap text-sm font-medium text-slate-700">
               <Link href="/suggerer" className="hover:text-blue-700">Suggérer</Link>
               <Link href="/commanditaires" className="hidden hover:text-blue-700 sm:inline">Commanditaires</Link>
               <Link href="/a-propos" className="hover:text-blue-700">À propos</Link>
