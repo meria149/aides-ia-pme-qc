@@ -318,13 +318,13 @@ export const PROGRAMMES: Programme[] = [
     description:
       "Aide les PME canadiennes à payer de la puissance de calcul pour l'IA. L'appel actuel vise uniquement la santé et les sciences de la vie.",
     admissibilite:
-      "Entreprises et organisations canadiennes admissibles; appel en cours limité au secteur de la santé et des sciences de la vie.",
+      "Entreprises et organisations canadiennes admissibles; appel limité au secteur de la santé et des sciences de la vie. Les déclarations d'intérêt ne sont plus acceptées; seuls les demandeurs invités peuvent présenter une demande complète.",
     tailles: ["micro", "petite", "moyenne"],
-    dateLimite: "Déclaration d'intérêt : 17 décembre 2026, 23 h 59 (HE); demande complète : 4 janvier 2027",
-    statut: "ouvert",
+    dateLimite: "Déclarations d'intérêt fermées depuis le 17 décembre 2026; demande complète sur invitation jusqu'au 4 janvier 2027",
+    statut: "fermé",
     url: "https://ised-isde.canada.ca/site/isde/fr/strategie-canada-puissance-calcul-souveraine-pour-lia/fonds-dacces-capacite-calcul-pour-lia",
     region: "Canada",
-    verifie: V,
+    verifie: "2026-12-30",
   },
   {
     slug: "mfor-formation-main-oeuvre",

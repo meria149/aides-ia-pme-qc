@@ -26,7 +26,7 @@ Note : certains sites gouvernementaux (canada.ca, nrc.canada.ca, revenuquebec.ca
 | BDC LIFT – Volet Transformation numérique et IA | Banque de développement du Canada (BDC) | continu | https://www.bdc.ca/fr/solutions/lift/transformation-numerique-ia |
 | BDC LIFT – Volet Productivité et équipement | Banque de développement du Canada (BDC) | continu | https://www.bdc.ca/fr/solutions/lift/productivite-equipement |
 | BDC Services-conseils – Technologie et IA | Banque de développement du Canada (BDC) | continu | https://www.bdc.ca/fr/consultation/technologie |
-| Fonds d'accès à une capacité de calcul pour l'IA | Innovation, Sciences et Développement économique Canada (ISDE) | ouvert | https://ised-isde.canada.ca/site/isde/fr/strategie-canada-puissance-calcul-souveraine-pour-lia/fonds-dacces-capacite-calcul-pour-lia |
+| Fonds d'accès à une capacité de calcul pour l'IA | Innovation, Sciences et Développement économique Canada (ISDE) | fermé (vérifié le 30 décembre 2026) | https://ised-isde.canada.ca/site/isde/fr/strategie-canada-puissance-calcul-souveraine-pour-lia/fonds-dacces-capacite-calcul-pour-lia |
 | Mesure de formation de la main-d'œuvre (MFOR) – volet entreprises | Services Québec (MESS) | continu | https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/former-main-oeuvre/developper-competences |
 | Mon succès numérique | Réseau des CCTT | continu | https://reseaucctt.ca/mon-succes-numerique-2 |
 | Mitacs Accélération | Mitacs | continu | https://www.mitacs.ca/fr-ca/nos-programmes/acceleration/ |
